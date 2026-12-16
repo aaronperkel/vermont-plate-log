@@ -27,7 +27,7 @@ const barlowCondensed = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.APP_BASE_URL ?? 'https://vermont-plate-log.vercel.app'),
+  metadataBase: new URL(process.env.APP_BASE_URL ?? 'https://plate-log.aaronperkel.com'),
   title: {
     default: 'Plate log',
     template: '%s — Plate log',
